@@ -1,0 +1,9 @@
+{
+ "key": "thin",
+ "n": 60,
+ "n_bscans": 60,
+ "tile": 160,
+ "cols": 10,
+ "volume": "thin",
+ "acquired": true
+}

@@ -1,0 +1,17 @@
+{
+ "call": {
+  "volume": "thin",
+  "device": "heidelberg_spectralis_9x9",
+  "laterality": "R",
+  "prompt": "A healthy OCT volume.",
+  "guidance": 2.0,
+  "seed": 1
+ },
+ "model": "SynOphsis-B (the Space's model)",
+ "n": 30,
+ "step": 2,
+ "n_bscans": 60,
+ "tile": 192,
+ "cols": 10,
+ "seconds_local": 12.1
+}

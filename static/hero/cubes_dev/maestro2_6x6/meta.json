@@ -1,0 +1,14 @@
+{
+ "key": "maestro2_6x6",
+ "source": "xl_thick_oct_topcon_maestro2_macula_6x6_x4",
+ "label": "Maestro2 6\u00d76",
+ "n": 60,
+ "step": 4,
+ "n_bscans": 240,
+ "tile": 96,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Topcon Maestro2",
+ "fov": "6 x 6 mm",
+ "volume": "thick_oct"
+}

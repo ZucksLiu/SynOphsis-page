@@ -1,0 +1,9 @@
+{
+ "key": "octa",
+ "n": 60,
+ "n_bscans": 60,
+ "tile": 160,
+ "cols": 10,
+ "volume": "thick_octa",
+ "acquired": true
+}

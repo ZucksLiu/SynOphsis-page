@@ -1,0 +1,14 @@
+{
+ "key": "thin",
+ "source": "xl_thin_heidelberg_spectralis_6x6_s3",
+ "label": "Thin OCT + IR",
+ "n": 60,
+ "step": 1,
+ "n_bscans": 60,
+ "tile": 160,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Heidelberg Spectralis",
+ "fov": "6 x 6 mm",
+ "volume": "thin"
+}

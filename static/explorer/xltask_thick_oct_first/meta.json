@@ -1,0 +1,51 @@
+{
+ "id": "xltask_thick_oct_first",
+ "group": "task",
+ "task": "first",
+ "volume": "thick_oct",
+ "device_id": "topcon_triton_macula_6x6",
+ "device": "Topcon Triton",
+ "fov": "6 x 6 mm",
+ "region": "macula",
+ "laterality": "L",
+ "seed": 102,
+ "prompt": "",
+ "guidance": 1.0,
+ "given_bscans": [
+  0,
+  1,
+  2
+ ],
+ "enface_given": false,
+ "source": "xl_thick_oct_topcon_triton_macula_6x6_s3",
+ "model": "SynOphsis-XL",
+ "checks": {
+  "given_psnr_vs_source": 39.93,
+  "free_psnr_vs_source": 25.56
+ },
+ "n_bscans": 240,
+ "tile": 256,
+ "cols": 16,
+ "preview": "bscans_s.webp",
+ "preview_tile": 128,
+ "chunks": {
+  "rows": 1,
+  "files": [
+   "bscans_r00.webp",
+   "bscans_r01.webp",
+   "bscans_r02.webp",
+   "bscans_r03.webp",
+   "bscans_r04.webp",
+   "bscans_r05.webp",
+   "bscans_r06.webp",
+   "bscans_r07.webp",
+   "bscans_r08.webp",
+   "bscans_r09.webp",
+   "bscans_r10.webp",
+   "bscans_r11.webp",
+   "bscans_r12.webp",
+   "bscans_r13.webp",
+   "bscans_r14.webp"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "key": "thin",
+  "source": "xl_thin_heidelberg_spectralis_6x6_s3",
+  "label": "Thin OCT + IR",
+  "n": 60,
+  "step": 1,
+  "n_bscans": 60,
+  "tile": 160,
+  "cols": 10,
+  "model": "SynOphsis-XL",
+  "device": "Heidelberg Spectralis",
+  "fov": "6 x 6 mm",
+  "volume": "thin"
+ },
+ {
+  "key": "thick",
+  "source": "xl_thick_oct_topcon_triton_macula_12x12_s2",
+  "label": "Thick OCT + CFP",
+  "n": 60,
+  "step": 4,
+  "n_bscans": 240,
+  "tile": 160,
+  "cols": 10,
+  "model": "SynOphsis-XL",
+  "device": "Topcon Triton",
+  "fov": "12 x 12 mm",
+  "volume": "thick_oct"
+ },
+ {
+  "key": "octa",
+  "source": "xl_thick_octa_topcon_triton_macula_6x6_s5",
+  "label": "OCTA",
+  "n": 60,
+  "step": 4,
+  "n_bscans": 240,
+  "tile": 160,
+  "cols": 10,
+  "model": "SynOphsis-XL",
+  "device": "Topcon Triton",
+  "fov": "6 x 6 mm",
+  "volume": "thick_octa"
+ }
+]

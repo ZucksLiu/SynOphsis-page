@@ -1,0 +1,14 @@
+{
+ "key": "triton_6x6",
+ "source": "xl_thick_oct_topcon_triton_macula_6x6_s3",
+ "label": "Triton 6\u00d76",
+ "n": 60,
+ "step": 4,
+ "n_bscans": 240,
+ "tile": 96,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Topcon Triton",
+ "fov": "6 x 6 mm",
+ "volume": "thick_oct"
+}

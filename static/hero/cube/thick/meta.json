@@ -1,0 +1,14 @@
+{
+ "key": "thick",
+ "source": "xl_thick_oct_topcon_triton_macula_12x12_s2",
+ "label": "Thick OCT + CFP",
+ "n": 60,
+ "step": 4,
+ "n_bscans": 240,
+ "tile": 160,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Topcon Triton",
+ "fov": "12 x 12 mm",
+ "volume": "thick_oct"
+}

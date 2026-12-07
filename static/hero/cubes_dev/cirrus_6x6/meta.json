@@ -1,0 +1,14 @@
+{
+ "key": "cirrus_6x6",
+ "source": "xl_thick_oct_zeiss_cirrus_macula_6x6_p12",
+ "label": "Cirrus 6\u00d76",
+ "n": 60,
+ "step": 4,
+ "n_bscans": 240,
+ "tile": 96,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Zeiss Cirrus",
+ "fov": "6 x 6 mm",
+ "volume": "thick_oct"
+}

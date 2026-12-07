@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SynOphsis: one generative model for ophthalmic 2D images and OCT volumes, generated together or from each other.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SynOphsis: Unified Ophthalmic Image and Volume Generation</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="static/eye/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="static/eye/favicon-64.png">
+  <link rel="apple-touch-icon" href="static/eye/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,600,700|Noto+Sans:400,500,600,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/site.css">
+</head>
+<body>
+
+<div id="tint" aria-hidden="true"></div>
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><span>Top</span></a>
+  <a href="#summary"><span>Summary</span></a>
+  <a href="#method"><span>Method</span></a>
+  <a href="#tasks"><span>Tasks</span></a>
+  <a href="#explorer"><span>Explorer</span></a>
+  <a href="#results"><span>Results</span></a>
+  <a href="#usage"><span>Usage</span></a>
+  <a href="#figures"><span>Gallery</span></a>
+  <a href="#bibtex"><span>BibTeX</span></a>
+</nav>
+
+<main>
+  <section id="top">
+    <header class="head">
+      <h1 class="ptitle"><span><span class="brand">SynOphsis</span>: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions</span></h1>
+      <p class="authors">
+        <span class="au">Yuekai Xu<sup>1,*</sup></span>
+        <span class="au">Zixuan Liu<sup>1,*,&dagger;</sup></span>
+        <span class="au">Aaron Honjaya<sup>1</sup></span>
+        <span class="au">Yue Wu<sup>2</sup></span>
+        <span class="au">Linda Shapiro<sup>1</sup></span>
+        <span class="au">Naoto Usuyama<sup>3</sup></span>
+        <span class="au">Sheng Zhang<sup>3</sup></span>
+        <span class="au">Guanghui Qin<sup>4</sup></span>
+        <span class="au">Tristan Naumann<sup>3</sup></span>
+        <span class="au">Aaron Lee<sup>5</sup></span>
+        <span class="au">Hoifung Poon<sup>4</sup></span>
+        <span class="au">Sheng Wang<sup>1,&dagger;</sup></span>
+      </p>
+      <p class="affils">
+        <span><sup>1</sup>Paul G. Allen School of Computer Science &amp; Engineering, University of Washington</span>
+        <span><sup>2</sup>Department of Ophthalmology, University of Washington</span>
+        <span><sup>3</sup>Microsoft</span>
+        <span><sup>4</sup>Recursion</span>
+        <span><sup>5</sup>Washington University in St. Louis</span>
+      </p>
+      <p class="anote"><sup>*</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>&dagger;</sup>Corresponding authors &nbsp;&middot;&nbsp; <a class="amail" href="mailto:zucksliu@cs.washington.edu"><span aria-hidden="true">&#9993;&#65039;</span> zucksliu@cs.washington.edu</a></p>
+      <div class="links">
+        <a class="lbtn" data-link="paper"><span class="ic" aria-hidden="true">&#128196;</span>Paper</a>
+        <a class="lbtn" data-link="code"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a>
+        <a class="lbtn" data-link="demo"><span class="ic" aria-hidden="true">&#129303;</span>Demo</a>
+        <a class="lbtn go" href="#usage"><span class="ic" aria-hidden="true">&#128640;</span>Usage</a>
+      </div>
+    </header>
+    <div class="stage" id="stage">
+      <div class="eye" aria-hidden="true">
+        <img class="grey" src="static/eye/eye_grey.webp" alt="">
+        <img class="color" data-src="static/eye/eye_color.webp" alt="">
+      </div>
+      <img class="wm" src="static/eye/wordmark.webp" alt="SynOphsis">
+      <button class="again" type="button">&#8634; replay</button>
+    </div>
+  </section>
+
+  <section id="summary">
+    <div class="col">
+     <div class="card-grey">
+      <div class="points">
+        <div class="pt em">
+          <svg viewBox="0 0 132 52" aria-hidden="true"><rect x="9" y="20" width="14" height="26" rx="4" fill="#ee7a34" fill-opacity=".82"/><rect x="29" y="12" width="14" height="34" rx="4" fill="#d7a604" fill-opacity=".82"/><rect x="49" y="24" width="14" height="22" rx="4" fill="#38a671" fill-opacity=".82"/><rect x="69" y="8" width="14" height="38" rx="4" fill="#29a8a7" fill-opacity=".82"/><rect x="89" y="16" width="14" height="30" rx="4" fill="#3181c6" fill-opacity=".82"/><rect x="109" y="22" width="14" height="24" rx="4" fill="#5b63bc" fill-opacity=".82"/></svg>
+          <h3>Every modality, one model</h3>
+          <p>2D images, thin and thick OCT, OCTA.</p>
+        </div>
+        <div class="pt em" style="--d:.1s">
+          <svg viewBox="0 0 132 52" aria-hidden="true"><rect x="8" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3"/><rect x="28" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3"/><rect x="48" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3"/><rect x="68" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3"/><rect x="97" y="10" width="26" height="26" rx="5" fill="#dbe7f6" stroke="#3181c6" stroke-width="1.3"/><path d="M8 44.5 H123" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/><path d="M8 41.5 V44.5 M123 41.5 V44.5" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/></svg>
+          <h3>2D and 3D in one sequence</h3>
+          <p>A volume and its en-face image, denoised together.</p>
+        </div>
+        <div class="pt em" style="--d:.2s">
+          <svg viewBox="0 0 132 52" aria-hidden="true"><rect x="8" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3" stroke-dasharray="3 2.2"/><rect x="28" y="10" width="15" height="26" rx="4" fill="#ee7a34" stroke="#ee7a34" stroke-width="1.3"/><rect x="48" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3" stroke-dasharray="3 2.2"/><rect x="68" y="10" width="15" height="26" rx="4" fill="#fbe3d4" stroke="#ee7a34" stroke-width="1.3" stroke-dasharray="3 2.2"/><rect x="97" y="10" width="26" height="26" rx="5" fill="#3181c6" stroke="#3181c6" stroke-width="1.3"/><path d="M8 44.5 H123" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/><path d="M8 41.5 V44.5 M123 41.5 V44.5" stroke="#9ca3af" stroke-width="1.2" stroke-linecap="round"/></svg>
+          <h3>Conditioning is a mask</h3>
+          <p>Give any subset, generate the rest.</p>
+        </div>
+      </div>
+      <div class="nums scope" aria-label="What SynOphsis covers; each number opens examples">
+        <button class="n" type="button" data-scope="mod" aria-expanded="false" aria-controls="scope-panel"><span class="v">11</span><span class="k">2D modalities</span></button>
+        <button class="n" type="button" data-scope="vol" aria-expanded="false" aria-controls="scope-panel"><span class="v">3</span><span class="k">volume protocols</span></button>
+        <button class="n" type="button" data-scope="dev" aria-expanded="false" aria-controls="scope-panel"><span class="v">6</span><span class="k">devices, 2D and 3D</span></button>
+        <button class="n" type="button" data-scope="fov" aria-expanded="false" aria-controls="scope-panel"><span class="v">3&ndash;20&nbsp;mm</span><span class="k">fields of view</span></button>
+      </div>
+      <div class="scope-panel" id="scope-panel" hidden></div>
+      <details class="abs">
+        <summary>Abstract</summary>
+        <p>An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and none generates a volume together with its en-face image.</p>
+        <p>We present SynOphsis, a unified ophthalmic generative model built on a joint token space for 2D images and 3D volumes. Shape-specific patch embedders place the latents of one frozen autoencoder on a common token grid, so a single stochastic-interpolant transformer denoises a volume and its en-face image as one self-attention sequence. Conditioning is thus a mask over this sequence, so any subset of the images can condition the others. One checkpoint therefore covers eleven 2D modalities, three volume protocols, completion from sparse observations, and generation conditioned on a paired image, modality and device, and we show text conditioning qualitatively. In contrast, each conditioning baseline carries a module built only for one task family.</p>
+        <p>On the tasks these baselines support, SynOphsis keeps their volumetric reconstruction accuracy, and joint tokenization adds under 0.01% of the parameters. Our SiT-based 3D-aware architecture also improves volume generation, and given the same observed B-scans, SynOphsis exceeds the retrained 3D latent diffusion baseline by 3.39 dB PSNR on average. On held-out internal OCT volumes, SynOphsis lowers FVD from that baseline's 56.2 to 32.9, near the real-data floor of 29.5. A volume and en-face image that SynOphsis generates together show the same eye, matching through their vessels with AUROC 0.896, against 0.973 for acquired pairs. A disease classifier trained only on SynOphsis volumes matches one trained on as many acquired volumes in five of six evaluations. Adding SynOphsis volumes raises the classifier's internal AUROC from about 0.59 to 0.76&ndash;0.83 when acquired volumes are scarce.</p>
+      </details>
+     </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="col">
+      <hr class="rule"><h2 class="em">Method</h2>
+      <p class="sub em">Hover a number or a card below: each new part of SynOphsis lights up in the figure.</p>
+      <div class="panel"><figure class="mfig em" id="mfig"></figure></div>
+      <h3 class="mini">What is new in SynOphsis</h3>
+      <div class="novel">
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#129513;</span>One token grid</h4><p>2D images, thin and thick volumes share one token grid and one backbone.</p></div>
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#128279;</span>Volume + en-face, one sequence</h4><p>Denoised together along one trajectory, for under 0.01% more parameters.</p></div>
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#127917;</span>Conditioning is a mask</h4><p>Any subset of inputs can be given; switching tasks adds no module.</p></div>
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#128208;</span>3D-aware SiT</h4><p>The interpolant transformer, extended from 2D images to OCT volumes.</p></div>
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#127919;</span>Cross-dimensional alignment</h4><p>REPA-style alignment to a frozen ophthalmic DINOv3, also across volume and en-face image.</p></div>
+        <div class="nv"><h4><span class="ne" aria-hidden="true">&#127991;&#65039;</span>Metadata and text</h4><p>Device, field of view and eye as labels; text through cross-attention.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <div class="col">
+      <hr class="rule"><h2 class="em">One model, many tasks</h2>
+      <p class="sub em">A task is which tokens are given (<span class="given-word">red</span>).</p>
+      <div class="em panel" id="taskbox">
+        <div class="pills"></div>
+        <div class="seq" aria-hidden="true"></div>
+        <p class="task-status mono"></p>
+        <div class="task-out"></div>
+        <button class="task-go" type="button">Open in the explorer &darr;</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="explorer">
+    <div class="col">
+      <hr class="rule"><h2 class="em">Explorer</h2>
+      <p class="sub em">Drag the en-face image or scroll the B-scan.</p>
+      <div class="em panel">
+        <div class="pills ex-mode">
+          <button class="pill on" type="button" data-tab="device">Device &middot; FOV &middot; region</button>
+          <button class="pill" type="button" data-tab="text">Disease prompt</button>
+          <button class="pill" type="button" data-tab="task">Given inputs</button>
+          <button class="pill" type="button" data-tab="pilot">2D &rarr; 2D</button>
+        </div>
+        <div class="bar-ctl"></div>
+        <div class="prompt"></div>
+        <div class="ex-view"></div>
+        <div class="ex-2d" style="display:none"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="col">
+      <hr class="rule"><h2>Results</h2>
+      <p class="sub">Three results of the paper against the retrained 3D latent diffusion baseline (3D LDM).</p>
+      <div class="chart" id="chart-cond">
+        <div class="chart-head">
+          <div><h3>Completing a volume from what is given</h3>
+            <p>PSNR of the generated volume, higher is better. SynOphsis-B gains <b>+3.39 dB</b> over the 3D LDM on average, given the same B-scans.</p></div>
+          <div class="seg2" role="group" aria-label="Protocol"><button type="button" class="on" data-p="thin">Thin OCT</button><button type="button" data-p="thick">Thick OCT</button></div>
+        </div>
+        <div class="legend"><span><i style="background:#e76e33"></i>3D LDM</span><span><i style="background:#2fa897"></i>SynOphsis-B</span><span><i style="background:#3b74c6"></i>SynOphsis-XL</span><span class="note">above each group: SynOphsis-B minus 3D LDM</span></div>
+        <div class="bars" aria-label="Grouped bar chart"></div>
+        <details class="numbers"><summary>Numbers</summary><div class="tbl"></div></details>
+      </div>
+      <div class="chart" id="chart-util">
+        <div class="chart-head">
+          <div><h3>Generated volumes as classifier training data</h3>
+            <p>Macro AUROC of a four-class OCT classifier, mean of three seeds. Each generator adds 100 volumes per class; at 0 the classifier trains on generated volumes alone.</p></div>
+          <div class="ctl-row">
+            <div class="seg2" role="group" aria-label="Test set"><button type="button" class="on" data-t="internal">Internal test</button><button type="button" data-t="Duke14">Duke14 (external)</button></div>
+            <div class="seg2" role="group" aria-label="Encoder"><button type="button" class="on" data-e="retfound_mae_oct">RETFound</button><button type="button" data-e="visionfm_oct">VisionFM</button><button type="button" data-e="octcube">OCTCube</button></div>
+          </div>
+        </div>
+        <div class="legend"><span><i class="dash"></i>Acquired only</span><span><i style="background:#e76e33"></i>+ 3D LDM</span><span><i style="background:#3b74c6"></i>+ SynOphsis-XL</span></div>
+        <div class="lines"></div>
+        <details class="numbers"><summary>Numbers</summary><div class="tbl"></div></details>
+      </div>
+      <div class="chart" id="chart-glaucoma">
+        <div class="chart-head">
+          <div><h3>A glaucoma prompt thins the inner retina</h3>
+            <p>Glaucoma is outside the classifier's four classes. Each generator samples 100 seeds under a healthy and a glaucoma prompt, and MIRAGE segments the retinal layers of every volume. Changes are in units of the healthy group's standard deviation.</p></div>
+        </div>
+        <div class="glc">
+          <div class="glc-text">
+            <p class="glc-cap">Change in ganglion cell layer (GCL) thickness</p>
+            <div class="glc-stats">
+              <div class="st"><span class="v">&minus;1.95</span><span class="k"><i style="background:#3b74c6"></i>SynOphsis-XL, glaucoma against healthy prompt</span></div>
+              <div class="st"><span class="v">&minus;1.12</span><span class="k"><i class="acq"></i>Acquired volumes, 82 glaucoma against 100 healthy eyes</span></div>
+              <div class="st"><span class="v">&minus;0.30</span><span class="k"><i style="background:#e76e33"></i>3D LDM, glaucoma against healthy prompt</span></div>
+            </div>
+            <p>Compared seed by seed, the glaucoma prompt gives SynOphsis-XL&rsquo;s volume a thinner GCL in 97 of the 100 seeds and a thinner inner plexiform layer in 95. A preglaucoma prompt thins the three innermost layers by about a quarter to a half as much, so these layers become thinner from the healthy prompt through preglaucoma to glaucoma.</p>
+          </div>
+          <figure class="glc-fig" title="Click to enlarge"><img src="static/paper/thumb/app_utility_glaucoma.webp" loading="lazy" decoding="async" alt="Change in RNFL, GCL and IPL thickness under the glaucoma and preglaucoma prompts, and one seed under three prompts"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="usage">
+    <div class="col">
+      <hr class="rule"><h2>&#128640; Use SynOphsis</h2>
+      <p class="sub">Generate from your own images and volumes, in the browser or from Python.</p>
+      <div class="links use-links">
+        <a class="lbtn" data-link="demo"><span class="ic" aria-hidden="true">&#129303;</span>Open the demo</a>
+        <a class="lbtn" data-link="code"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+      </div>
+      <div class="use panel">
+        <div class="use-code">
+          <div class="term" id="term">
+            <div class="term-bar"><i></i><i></i><i></i><span>quickstart.py</span><button class="copy" id="copy-api" type="button">Copy</button></div>
+            <pre class="term-code"><code id="api-text">from gradio_client import Client, handle_file
+
+# 🔑 sign in: your Hugging Face token, passed twice
+c = Client("zucksliu/SynOphsis",
+           token=HF_TOKEN, oauth_token=HF_TOKEN)
+
+# 🎲 a volume and its en-face image, together
+enface, bscan, files, info = c.predict(
+    "thin", "heidelberg_spectralis_9x9", "R",
+    "A healthy OCT volume.", 2.0, 1,
+    api_name="/joint")
+
+# 🔁 the volume under your own en-face image
+out = c.predict(handle_file("my_ir.png"), "thin",
+    "heidelberg_spectralis_9x9", "R", "", 1.0, 0, 1.0,
+    api_name="/two_d_to_3d")</code></pre>
+            <div class="term-run" hidden><span class="spin" aria-hidden="true"></span><span class="run-txt">running <b>/joint</b> on the Space&hellip;</span><span class="pbar"><i></i></span></div>
+            <div class="term-out" hidden>
+              <figure><canvas class="out-en" width="256" height="256"></canvas><figcaption>enface</figcaption></figure>
+              <figure><canvas class="out-b" width="256" height="256"></canvas><figcaption class="out-bl">B-scan 1 of 60</figcaption></figure>
+              <ul class="files"><li>&#128444;&#65039; enface.png</li><li>&#129482; volume.nii.gz</li><li>&#128444;&#65039; middle_bscan.png</li><li>&#9881;&#65039; settings.json</li></ul>
+            </div>
+          </div>
+          <p class="term-note">The output shown is what this <code>/joint</code> call returned when run with the Space&rsquo;s code and model (SynOphsis-B). <button class="replay" type="button">&#8634; replay</button></p>
+        </div>
+        <div class="use-steps">
+          <ol class="steps">
+            <li><span class="se" aria-hidden="true">&#128273;</span><div><b>Sign in with Hugging Face</b><p>In the browser, use the button at the top of the demo. From Python, pass your token twice, as in the code.</p></div></li>
+            <li><span class="se" aria-hidden="true">&#129514;</span><div><b>Pick a task</b><p>&#127922; a volume and its en-face image together &middot; &#128257; a volume from your en-face image, or the reverse &middot; &#129513; your volume completed from a few slices &middot; &#128444;&#65039; 2D images and 2D &rarr; 2D</p></div></li>
+            <li><span class="se" aria-hidden="true">&#128230;</span><div><b>Get your files</b><p>Preview images, the volume as <code>.nii.gz</code>, the en-face image as <code>.png</code>, and the settings of the call.</p></div></li>
+          </ol>
+          <p class="quota">&#9201;&#65039; <b>30 2D</b> and <b>15 3D</b> calls per account per day, reset at 00:00 UTC.</p>
+          <p class="contact-line">&#9993;&#65039; For higher usage limits or research collaborations, please contact <a href="mailto:zucksliu@cs.washington.edu">zucksliu@cs.washington.edu</a>.</p>
+        </div>
+      </div>
+      <details class="more">
+        <summary>&#128203; All six endpoints</summary>
+        <table class="api-table">
+          <thead><tr><th>endpoint</th><th>you give</th><th>you get</th><th>per day</th></tr></thead>
+          <tbody>
+            <tr><td><code>/image_2d</code></td><td>a modality, a text prompt</td><td>one 2D image</td><td>30 (2D)</td></tr>
+            <tr><td><code>/joint</code></td><td>thin or thick OCT / OCTA, device, eye, a text prompt</td><td>a volume and its en-face image, together</td><td>15 (3D)</td></tr>
+            <tr><td><code>/two_d_to_3d</code></td><td>your en-face image</td><td>the volume under it</td><td>15 (3D)</td></tr>
+            <tr><td><code>/inpaint</code></td><td>your volume, which of its slices are given (and its en-face image)</td><td>the rest of the volume</td><td>15 (3D)</td></tr>
+            <tr><td><code>/three_d_to_2d</code></td><td>your volume</td><td>its en-face image</td><td>15 (3D)</td></tr>
+            <tr><td><code>/two_d_to_2d</code></td><td>your infrared or colour photograph</td><td>the same eye on up to five other devices</td><td>30 (2D)</td></tr>
+          </tbody>
+        </table>
+        <pre class="bib more-code"># 🧩 your volume, completed from three of its slices
+out = c.predict(handle_file("my_oct.nii.gz"),
+    "first_middle_last", None, "thin",
+    "heidelberg_spectralis_9x9", "R", "", 1.0, 0,
+    "training", api_name="/inpaint")
+
+c.view_api()   # every endpoint with its parameters</pre>
+      </details>
+      <details class="more">
+        <summary>&#129534; Conditions and uploads</summary>
+        <ul class="conds">
+          <li><b>Volume type</b>: <code>thin</code> (60 B-scans, Heidelberg Spectralis), <code>thick_oct</code> or <code>thick_octa</code> (240 B-scans).</li>
+          <li><b>Device</b>: thin <code>heidelberg_spectralis_9x9</code>; thick <code>topcon_maestro2_macula_6x6</code>, <code>topcon_triton_macula_6x6</code>, <code>topcon_triton_macula_12x12</code>, <code>zeiss_cirrus_macula_6x6</code>, <code>zeiss_cirrus_optic_disc_6x6</code>.</li>
+          <li><b>Text prompt</b>: the training form, e.g. &ldquo;A healthy OCT volume.&rdquo; or &ldquo;An OCT volume of a patient with drusen (degenerative) of macula.&rdquo;</li>
+          <li><b>Guidance</b> 1, 1.5 or 2 (on the text only); <b>seed</b> 0 to 2<sup>31</sup>&minus;1, or &minus;1 for a random one.</li>
+          <li><b>Uploads</b>: images as PNG or JPEG (resized to 256&times;256); volumes as NIfTI or <code>.npy</code>, up to 200&nbsp;MB.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+  <section id="figures">
+    <div class="col">
+      <hr class="rule"><h2>Gallery</h2>
+      <p class="sub">Figures from the paper. <b>&#128269; Click a figure to see it in full and zoom in</b>; arrow keys move between figures.</p>
+      <div class="panel">
+      <div class="pills gal-tabs"></div>
+      <div class="gstage" tabindex="0">
+        <button class="garrow gprev" type="button" aria-label="Previous figure">&#8249;</button>
+        <div class="gmain" title="Click to zoom"></div>
+        <button class="garrow gnext" type="button" aria-label="Next figure">&#8250;</button>
+      </div>
+      <p class="gcap"></p>
+      <div class="gstrip" role="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bibtex">
+    <div class="col">
+      <hr class="rule"><h2 class="em">BibTeX</h2>
+      <div class="bib em" style="margin-top:20px"><button class="copy" id="copy-bib" type="button">Copy</button><span id="bib-text">@article{xu2026synophsis,
+  title   = {SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions},
+  author  = {Xu, Yuekai and Liu, Zixuan and Honjaya, Aaron and Wu, Yue and
+             Shapiro, Linda and Usuyama, Naoto and Zhang, Sheng and Qin, Guanghui and
+             Naumann, Tristan and Lee, Aaron and Poon, Hoifung and Wang, Sheng},
+  journal = {Under review},
+  year    = {2026}
+}</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>SynOphsis is a research model. Its outputs are synthetic and must not be used for diagnosis or treatment.</footer>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Figure viewer">
+  <div class="lb-top">
+    <span class="lb-title"></span>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous">&larr;</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next">&rarr;</button>
+    <button class="lb-btn lb-out" type="button" aria-label="Zoom out">&minus;</button>
+    <button class="lb-btn lb-in" type="button" aria-label="Zoom in">+</button>
+    <button class="lb-btn lb-fit" type="button">Fit</button>
+    <button class="lb-btn lb-close" type="button">Close</button>
+  </div>
+  <div class="lb-view"><img alt=""></div>
+  <p class="lb-cap"></p>
+</div>
+
+<script src="static/js/content.js"></script>
+<script src="static/js/viewer.js"></script>
+<script src="static/js/site.js"></script>
+<script src="static/js/scope.js"></script>
+</body>
+</html>

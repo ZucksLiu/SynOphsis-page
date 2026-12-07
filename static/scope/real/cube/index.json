@@ -1,0 +1,32 @@
+[
+ {
+  "key": "thin",
+  "n": 60,
+  "n_bscans": 60,
+  "tile": 160,
+  "cols": 10,
+  "volume": "thin",
+  "acquired": true,
+  "label": "Thin OCT + IR"
+ },
+ {
+  "key": "thick",
+  "n": 60,
+  "n_bscans": 60,
+  "tile": 160,
+  "cols": 10,
+  "volume": "thick_oct",
+  "acquired": true,
+  "label": "Thick OCT + CFP"
+ },
+ {
+  "key": "octa",
+  "n": 60,
+  "n_bscans": 60,
+  "tile": 160,
+  "cols": 10,
+  "volume": "thick_octa",
+  "acquired": true,
+  "label": "Thick OCTA"
+ }
+]

@@ -1,0 +1,680 @@
+{
+ "twod": [
+  {
+   "src": "a10_cfp_0.webp",
+   "label": "CFP",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_cfp_1.webp",
+   "label": "CFP",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_oct_0.webp",
+   "label": "OCT",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_oct_1.webp",
+   "label": "OCT",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ffa_0.webp",
+   "label": "FFA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ffa_1.webp",
+   "label": "FFA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ir_0.webp",
+   "label": "IR",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ir_1.webp",
+   "label": "IR",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_as-oct_0.webp",
+   "label": "AS-OCT",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_as-oct_1.webp",
+   "label": "AS-OCT",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_icga_0.webp",
+   "label": "ICGA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_icga_1.webp",
+   "label": "ICGA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_external_eye_0.webp",
+   "label": "External eye",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_external_eye_1.webp",
+   "label": "External eye",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_orbital_mri_0.webp",
+   "label": "Orbital MRI",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_orbital_mri_1.webp",
+   "label": "Orbital MRI",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_faf_0.webp",
+   "label": "FAF",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_faf_1.webp",
+   "label": "FAF",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_octa_0.webp",
+   "label": "OCTA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_octa_1.webp",
+   "label": "OCTA",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_slit_lamp_0.webp",
+   "label": "Slit lamp",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_slit_lamp_1.webp",
+   "label": "Slit lamp",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ultrasound_0.webp",
+   "label": "Ultrasound",
+   "fig": "A.10"
+  },
+  {
+   "src": "a10_ultrasound_1.webp",
+   "label": "Ultrasound",
+   "fig": "A.10"
+  },
+  {
+   "src": "f1c_2d_00.webp",
+   "label": "FFA",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_01.webp",
+   "label": "FFA",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_02.webp",
+   "label": "OCT",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_03.webp",
+   "label": "OCT",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_04.webp",
+   "label": "FAF",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_05.webp",
+   "label": "FAF",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_06.webp",
+   "label": "CFP",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_07.webp",
+   "label": "CFP",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_10.webp",
+   "label": "IR",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_11.webp",
+   "label": "IR",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_12.webp",
+   "label": "AS-OCT",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_13.webp",
+   "label": "AS-OCT",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_14.webp",
+   "label": "ICGA",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_15.webp",
+   "label": "ICGA",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_16.webp",
+   "label": "OCTA",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_2d_17.webp",
+   "label": "OCTA",
+   "fig": "1c"
+  }
+ ],
+ "volumes": [
+  {
+   "frames": [
+    "a11_00_0.webp",
+    "a11_00_1.webp",
+    "a11_00_2.webp",
+    "a11_00_3.webp"
+   ],
+   "device": "Heidelberg Spectralis",
+   "slab": "thin",
+   "fov": "3\u00d73 mm",
+   "region": "macula",
+   "n": 60,
+   "fig": "A.11"
+  },
+  {
+   "frames": [
+    "a11_01_0.webp",
+    "a11_01_1.webp",
+    "a11_01_2.webp",
+    "a11_01_3.webp"
+   ],
+   "device": "Topcon Maestro2",
+   "slab": "thick",
+   "fov": "6\u00d76 mm",
+   "region": "macula",
+   "n": 240,
+   "fig": "A.11"
+  },
+  {
+   "frames": [
+    "a11_10_0.webp",
+    "a11_10_1.webp",
+    "a11_10_2.webp",
+    "a11_10_3.webp"
+   ],
+   "device": "Topcon Triton",
+   "slab": "thick",
+   "fov": "6\u00d76 mm",
+   "region": "macula",
+   "n": 240,
+   "fig": "A.11"
+  },
+  {
+   "frames": [
+    "a11_11_0.webp",
+    "a11_11_1.webp",
+    "a11_11_2.webp",
+    "a11_11_3.webp"
+   ],
+   "device": "Topcon Triton",
+   "slab": "thick",
+   "fov": "12\u00d712 mm",
+   "region": "macula",
+   "n": 240,
+   "fig": "A.11"
+  },
+  {
+   "frames": [
+    "a11_20_0.webp",
+    "a11_20_1.webp",
+    "a11_20_2.webp",
+    "a11_20_3.webp"
+   ],
+   "device": "Zeiss Cirrus",
+   "slab": "thick",
+   "fov": "6\u00d76 mm",
+   "region": "macula",
+   "n": 240,
+   "fig": "A.11"
+  },
+  {
+   "frames": [
+    "a11_21_0.webp",
+    "a11_21_1.webp",
+    "a11_21_2.webp",
+    "a11_21_3.webp"
+   ],
+   "device": "Zeiss Cirrus",
+   "slab": "thick",
+   "fov": "6\u00d76 mm",
+   "region": "optic disc",
+   "n": 240,
+   "fig": "A.11"
+  }
+ ],
+ "joint": [
+  {
+   "frames": [
+    "f1c_joint_00_0.webp",
+    "f1c_joint_00_1.webp",
+    "f1c_joint_00_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#30",
+    "#59"
+   ],
+   "enface": "f1c_joint_00_enface.webp",
+   "kind": "Thin OCT",
+   "slab": "thin",
+   "n": 60,
+   "fig": "1c"
+  },
+  {
+   "frames": [
+    "f1c_joint_01_0.webp",
+    "f1c_joint_01_1.webp",
+    "f1c_joint_01_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#30",
+    "#59"
+   ],
+   "enface": "f1c_joint_01_enface.webp",
+   "kind": "Thin OCT",
+   "slab": "thin",
+   "n": 60,
+   "fig": "1c"
+  },
+  {
+   "frames": [
+    "f1c_joint_10_0.webp",
+    "f1c_joint_10_1.webp",
+    "f1c_joint_10_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#126",
+    "#239"
+   ],
+   "enface": "f1c_joint_10_enface.webp",
+   "kind": "Thick OCT",
+   "slab": "thick",
+   "n": 240,
+   "fig": "1c"
+  },
+  {
+   "frames": [
+    "f1c_joint_11_0.webp",
+    "f1c_joint_11_1.webp",
+    "f1c_joint_11_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#126",
+    "#239"
+   ],
+   "enface": "f1c_joint_11_enface.webp",
+   "kind": "Thick OCT",
+   "slab": "thick",
+   "n": 240,
+   "fig": "1c"
+  },
+  {
+   "frames": [
+    "f1c_joint_20_0.webp",
+    "f1c_joint_20_1.webp",
+    "f1c_joint_20_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#126",
+    "#239"
+   ],
+   "enface": "f1c_joint_20_enface.webp",
+   "kind": "OCTA",
+   "slab": "thick",
+   "n": 240,
+   "fig": "1c"
+  },
+  {
+   "frames": [
+    "f1c_joint_21_0.webp",
+    "f1c_joint_21_1.webp",
+    "f1c_joint_21_2.webp"
+   ],
+   "frame_labels": [
+    "#1",
+    "#126",
+    "#239"
+   ],
+   "enface": "f1c_joint_21_enface.webp",
+   "kind": "OCTA",
+   "slab": "thick",
+   "n": 240,
+   "fig": "1c"
+  }
+ ],
+ "text": [
+  {
+   "src": "f1c_text_00.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_01.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_02.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_03.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_04.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_05.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_06.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_07.webp",
+   "prompt": "Colour fundus photograph showing diabetic retinopathy",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_10.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_11.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_12.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_13.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_14.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_15.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_16.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_17.webp",
+   "prompt": "OCT B-scan with macular pathology",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_20.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_21.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_22.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_23.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_24.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_25.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_26.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  },
+  {
+   "src": "f1c_text_27.webp",
+   "prompt": "Fluorescein angiography showing choroidal neovascularization",
+   "fig": "1c"
+  }
+ ],
+ "text3d": [
+  {
+   "arm": "healthy",
+   "class": "healthy",
+   "prompt": "A healthy OCT volume.",
+   "enface": "t3d_healthy_enface.webp",
+   "frames": [
+    "t3d_healthy_18.webp",
+    "t3d_healthy_24.webp",
+    "t3d_healthy_30.webp",
+    "t3d_healthy_36.webp",
+    "t3d_healthy_42.webp"
+   ],
+   "frame_labels": [
+    "#19",
+    "#25",
+    "#31",
+    "#37",
+    "#43"
+   ],
+   "n": 60,
+   "seed": 1000006
+  },
+  {
+   "arm": "erm",
+   "class": "epiretinal_membrane",
+   "prompt": "An OCT volume of a patient with puckering of macula.",
+   "enface": "t3d_erm_enface.webp",
+   "frames": [
+    "t3d_erm_18.webp",
+    "t3d_erm_24.webp",
+    "t3d_erm_30.webp",
+    "t3d_erm_36.webp",
+    "t3d_erm_42.webp"
+   ],
+   "frame_labels": [
+    "#19",
+    "#25",
+    "#31",
+    "#37",
+    "#43"
+   ],
+   "n": 60,
+   "seed": 1000006
+  },
+  {
+   "arm": "cystoid",
+   "class": "cystoid_macular_degeneration",
+   "prompt": "An OCT volume of a patient with cystoid macular degeneration.",
+   "enface": "t3d_cystoid_enface.webp",
+   "frames": [
+    "t3d_cystoid_18.webp",
+    "t3d_cystoid_24.webp",
+    "t3d_cystoid_30.webp",
+    "t3d_cystoid_36.webp",
+    "t3d_cystoid_42.webp"
+   ],
+   "frame_labels": [
+    "#19",
+    "#25",
+    "#31",
+    "#37",
+    "#43"
+   ],
+   "n": 60,
+   "seed": 1000006
+  },
+  {
+   "arm": "amd",
+   "class": "macular_degeneration",
+   "prompt": "An OCT volume of a patient with unspecified macular degeneration.",
+   "enface": "t3d_amd_enface.webp",
+   "frames": [
+    "t3d_amd_18.webp",
+    "t3d_amd_24.webp",
+    "t3d_amd_30.webp",
+    "t3d_amd_36.webp",
+    "t3d_amd_42.webp"
+   ],
+   "frame_labels": [
+    "#19",
+    "#25",
+    "#31",
+    "#37",
+    "#43"
+   ],
+   "n": 60,
+   "seed": 1000006
+  }
+ ],
+ "cond": [
+  {
+   "label": "3 B-scans given",
+   "source": "xltask_thin_mid",
+   "items": [
+    {
+     "src": "cond_xltask_thin_mid_0.webp",
+     "label": "#32",
+     "given": true
+    },
+    {
+     "src": "cond_xltask_thin_mid_1.webp",
+     "label": "#6",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_mid_2.webp",
+     "label": "#19",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_mid_3.webp",
+     "label": "#45",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_mid_4.webp",
+     "label": "#58",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_mid_5.webp",
+     "label": "en-face",
+     "given": false
+    }
+   ]
+  },
+  {
+   "label": "en-face given",
+   "source": "xltask_thin_enface",
+   "items": [
+    {
+     "src": "cond_xltask_thin_enface_0.webp",
+     "label": "en-face",
+     "given": true
+    },
+    {
+     "src": "cond_xltask_thin_enface_1.webp",
+     "label": "#6",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_enface_2.webp",
+     "label": "#19",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_enface_3.webp",
+     "label": "#32",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_enface_4.webp",
+     "label": "#45",
+     "given": false
+    },
+    {
+     "src": "cond_xltask_thin_enface_5.webp",
+     "label": "#58",
+     "given": false
+    }
+   ]
+  }
+ ]
+}

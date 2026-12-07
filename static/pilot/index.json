@@ -1,0 +1,318 @@
+[
+ {
+  "id": "T1_aurora__maestro2_2",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "aurora",
+   "name": "Aurora (handheld)",
+   "src": "T1_aurora__maestro2_2/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1_aurora__maestro2_2/gen_maestro2.webp",
+    "real": "T1_aurora__maestro2_2/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 32.27
+ },
+ {
+  "id": "T1_eidon_ir__eidon_cfp_2",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "eidon_ir",
+   "name": "Eidon IR",
+   "src": "T1_eidon_ir__eidon_cfp_2/given.webp"
+  },
+  "targets": [
+   {
+    "type": "eidon_cfp",
+    "name": "Eidon CFP",
+    "gen": "T1_eidon_ir__eidon_cfp_2/gen_eidon_cfp.webp",
+    "real": "T1_eidon_ir__eidon_cfp_2/real_eidon_cfp.webp"
+   }
+  ],
+  "psnr_mean": 26.12
+ },
+ {
+  "id": "T1_maestro2__cirrus_ir_3",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "maestro2",
+   "name": "Maestro2 CFP",
+   "src": "T1_maestro2__cirrus_ir_3/given.webp"
+  },
+  "targets": [
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T1_maestro2__cirrus_ir_3/gen_cirrus_ir.webp",
+    "real": "T1_maestro2__cirrus_ir_3/real_cirrus_ir.webp"
+   }
+  ],
+  "psnr_mean": 22.0
+ },
+ {
+  "id": "T1_spectralis_ir__cirrus_ir_2",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "spectralis_ir",
+   "name": "Spectralis IR",
+   "src": "T1_spectralis_ir__cirrus_ir_2/given.webp"
+  },
+  "targets": [
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T1_spectralis_ir__cirrus_ir_2/gen_cirrus_ir.webp",
+    "real": "T1_spectralis_ir__cirrus_ir_2/real_cirrus_ir.webp"
+   }
+  ],
+  "psnr_mean": 21.27
+ },
+ {
+  "id": "T1_spectralis_ir__maestro2_1",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "spectralis_ir",
+   "name": "Spectralis IR",
+   "src": "T1_spectralis_ir__maestro2_1/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1_spectralis_ir__maestro2_1/gen_maestro2.webp",
+    "real": "T1_spectralis_ir__maestro2_1/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 30.76
+ },
+ {
+  "id": "T1_triton__maestro2_3",
+  "task": "T1",
+  "region": "macula",
+  "kind": "one-to-one",
+  "given": {
+   "type": "triton",
+   "name": "Triton CFP",
+   "src": "T1_triton__maestro2_3/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1_triton__maestro2_3/gen_maestro2.webp",
+    "real": "T1_triton__maestro2_3/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 29.92
+ },
+ {
+  "id": "T1d_aurora__maestro2_1",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "aurora",
+   "name": "Aurora (handheld)",
+   "src": "T1d_aurora__maestro2_1/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1d_aurora__maestro2_1/gen_maestro2.webp",
+    "real": "T1d_aurora__maestro2_1/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 28.12
+ },
+ {
+  "id": "T1d_cirrus_ir__eidon_cfp_3",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "cirrus_ir",
+   "name": "Cirrus IR",
+   "src": "T1d_cirrus_ir__eidon_cfp_3/given.webp"
+  },
+  "targets": [
+   {
+    "type": "eidon_cfp",
+    "name": "Eidon CFP",
+    "gen": "T1d_cirrus_ir__eidon_cfp_3/gen_eidon_cfp.webp",
+    "real": "T1d_cirrus_ir__eidon_cfp_3/real_eidon_cfp.webp"
+   }
+  ],
+  "psnr_mean": 21.28
+ },
+ {
+  "id": "T1d_maestro2__cirrus_ir_3",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "maestro2",
+   "name": "Maestro2 CFP",
+   "src": "T1d_maestro2__cirrus_ir_3/given.webp"
+  },
+  "targets": [
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T1d_maestro2__cirrus_ir_3/gen_cirrus_ir.webp",
+    "real": "T1d_maestro2__cirrus_ir_3/real_cirrus_ir.webp"
+   }
+  ],
+  "psnr_mean": 26.35
+ },
+ {
+  "id": "T1d_spectralis_ir__cirrus_ir_1",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "spectralis_ir",
+   "name": "Spectralis IR",
+   "src": "T1d_spectralis_ir__cirrus_ir_1/given.webp"
+  },
+  "targets": [
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T1d_spectralis_ir__cirrus_ir_1/gen_cirrus_ir.webp",
+    "real": "T1d_spectralis_ir__cirrus_ir_1/real_cirrus_ir.webp"
+   }
+  ],
+  "psnr_mean": 20.97
+ },
+ {
+  "id": "T1d_spectralis_ir__maestro2_1",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "spectralis_ir",
+   "name": "Spectralis IR",
+   "src": "T1d_spectralis_ir__maestro2_1/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1d_spectralis_ir__maestro2_1/gen_maestro2.webp",
+    "real": "T1d_spectralis_ir__maestro2_1/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 26.22
+ },
+ {
+  "id": "T1d_triton__maestro2_2",
+  "task": "T1d",
+  "region": "optic disc",
+  "kind": "one-to-one",
+  "given": {
+   "type": "triton",
+   "name": "Triton CFP",
+   "src": "T1d_triton__maestro2_2/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T1d_triton__maestro2_2/gen_maestro2.webp",
+    "real": "T1d_triton__maestro2_2/real_maestro2.webp"
+   }
+  ],
+  "psnr_mean": 28.04
+ },
+ {
+  "id": "T4_3",
+  "task": "T4",
+  "region": "macula",
+  "kind": "one-to-four",
+  "given": {
+   "type": "aurora",
+   "name": "Aurora (handheld)",
+   "src": "T4_3/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T4_3/gen_maestro2.webp",
+    "real": "T4_3/real_maestro2.webp"
+   },
+   {
+    "type": "eidon_cfp",
+    "name": "Eidon CFP",
+    "gen": "T4_3/gen_eidon_cfp.webp",
+    "real": "T4_3/real_eidon_cfp.webp"
+   },
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T4_3/gen_cirrus_ir.webp",
+    "real": "T4_3/real_cirrus_ir.webp"
+   },
+   {
+    "type": "spectralis_ir",
+    "name": "Spectralis IR",
+    "gen": "T4_3/gen_spectralis_ir.webp",
+    "real": "T4_3/real_spectralis_ir.webp"
+   }
+  ],
+  "psnr_mean": 23.6
+ },
+ {
+  "id": "T4d_1",
+  "task": "T4d",
+  "region": "optic disc",
+  "kind": "one-to-four",
+  "given": {
+   "type": "aurora",
+   "name": "Aurora (handheld)",
+   "src": "T4d_1/given.webp"
+  },
+  "targets": [
+   {
+    "type": "maestro2",
+    "name": "Maestro2 CFP",
+    "gen": "T4d_1/gen_maestro2.webp",
+    "real": "T4d_1/real_maestro2.webp"
+   },
+   {
+    "type": "eidon_cfp",
+    "name": "Eidon CFP",
+    "gen": "T4d_1/gen_eidon_cfp.webp",
+    "real": "T4d_1/real_eidon_cfp.webp"
+   },
+   {
+    "type": "cirrus_ir",
+    "name": "Cirrus IR",
+    "gen": "T4d_1/gen_cirrus_ir.webp",
+    "real": "T4d_1/real_cirrus_ir.webp"
+   },
+   {
+    "type": "spectralis_ir",
+    "name": "Spectralis IR",
+    "gen": "T4d_1/gen_spectralis_ir.webp",
+    "real": "T4d_1/real_spectralis_ir.webp"
+   }
+  ],
+  "psnr_mean": 22.83
+ }
+]

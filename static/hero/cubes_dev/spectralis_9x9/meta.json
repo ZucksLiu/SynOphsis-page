@@ -1,0 +1,14 @@
+{
+ "key": "spectralis_9x9",
+ "source": "xl_thin_heidelberg_spectralis_9x9_s6",
+ "label": "Spectralis 9\u00d79",
+ "n": 60,
+ "step": 1,
+ "n_bscans": 60,
+ "tile": 96,
+ "cols": 10,
+ "model": "SynOphsis-XL",
+ "device": "Heidelberg Spectralis",
+ "fov": "9 x 9 mm",
+ "volume": "thin"
+}

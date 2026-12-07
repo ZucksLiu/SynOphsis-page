@@ -1,0 +1,37 @@
+{
+ "id": "xltask_thin_first_mid_last",
+ "group": "task",
+ "task": "first_mid_last",
+ "volume": "thin",
+ "device_id": "heidelberg_spectralis_6x6",
+ "device": "Heidelberg Spectralis",
+ "fov": "6 x 6 mm",
+ "region": "macula",
+ "laterality": "L",
+ "seed": 101,
+ "prompt": "",
+ "guidance": 1.0,
+ "given_bscans": [
+  0,
+  1,
+  2,
+  30,
+  31,
+  32,
+  57,
+  58,
+  59
+ ],
+ "enface_given": false,
+ "source": "xl_thin_heidelberg_spectralis_6x6_s1",
+ "model": "SynOphsis-XL",
+ "checks": {
+  "given_psnr_vs_source": 34.89,
+  "free_psnr_vs_source": 19.76
+ },
+ "n_bscans": 60,
+ "tile": 256,
+ "cols": 16,
+ "preview": "bscans_s.webp",
+ "preview_tile": 128
+}
