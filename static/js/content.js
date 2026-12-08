@@ -1,4 +1,4 @@
-window.LINKS = { paper: '', code: 'https://github.com/ZucksLiu/SynOphsis', demo: 'https://huggingface.co/spaces/zucksliu/SynOphsis' };
+window.LINKS = { paper: 'https://arxiv.org/abs/2612.10113', code: 'https://github.com/ZucksLiu/SynOphsis', demo: 'https://huggingface.co/spaces/zucksliu/SynOphsis' };
 window.CONTENT = {
   method: [
     { t: 'One token grid', pin: [0.547, 0.377], box: [[0.533, 0.158, 0.051, 0.692]] },
